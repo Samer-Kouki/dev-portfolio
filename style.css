@@ -1,0 +1,75 @@
+/* Grundlegendes Design */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f4f9;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+/* Der obere Bereich (Header) */
+header {
+    background-color: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 4rem 2rem;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+}
+
+header p {
+    font-size: 1.2rem;
+    color: #1abc9c;
+}
+
+/* Bereich für deine Projekte */
+#projekte {
+    max-width: 1000px;
+    margin: 2rem auto;
+    padding: 0 2rem;
+}
+
+#projekte h2 {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+/* Das Design für eine einzelne Projekt-Karte */
+.projekt-karte {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    margin-bottom: 1.5rem;
+    transition: transform 0.2s;
+}
+
+.projekt-karte:hover {
+    transform: translateY(-5px); /* Coole Animation beim Drüberfahren */
+}
+
+/* Links / Buttons */
+a {
+    display: inline-block;
+    background-color: #1abc9c;
+    color: white;
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    margin-top: 1rem;
+}
+
+a:hover {
+    background-color: #16a085;
+}
+
+/* Footer / Kontakt */
+footer {
+    text-align: center;
+    padding: 3rem;
+    background-color: #2c3e50;
+    color: white;
+}
